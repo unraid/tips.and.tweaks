@@ -2,12 +2,12 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name		"tips.and.tweaks">
 <!ENTITY author		"Limetech">
-<!ENTITY version	"2025.03.06">
+<!ENTITY version	"2026.12.20">
 <!ENTITY launch		"Settings/TipsAndTweaks">
 <!ENTITY gitURL		"https://raw.githubusercontent.com/unraid/&name;/master">
 <!ENTITY pluginURL	"&gitURL;/&name;.plg">
 <!ENTITY supportURL	"https://forums.unraid.net/topic/47527-tips-and-tweaks-plugin-to-possibly-improve-performance-of-unraid-and-vms/?tab=comments#comment-468361">
-<!ENTITY MD5		"689d2b8258a672dfa7513b9fe4be5f66">
+<!ENTITY MD5		"5a21f224e581f76252115fbd9d790482">
 ]>
 
 <PLUGIN	name="&name;"
@@ -22,9 +22,16 @@
 <CHANGES>
 ##&name;
 ###&version;
-- Add: Change to Unraid repository.
+- Fix: Schedule Intel Turbo/AMD Performance Boost now defaults to No.
+- Fix: Accept spaces as well as commas between Ethernet NICs, and remove the 'binary operator expected' error.
+- Fix: Remove the turbo boost schedule when the plugin is uninstalled.
+- Fix: Tips page list formatting.
+- Fix: Display issues on Unraid 7.2.
 
 ###2025.03.06
+- Add: Change to Unraid repository.
+
+###2025.02.28
 - Fix: Add 'Balanced Power' to the 'Normal CPU Scaling Governor' setting for the 'AMD Pstate EPP' Governor.
 - Fix: Add additional help for the 'Balanced Performance' and 'Balanced Power' modes of the CPU Governor for the AMD Governors.
 
