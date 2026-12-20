@@ -517,8 +517,11 @@ no_buffer="N/A"
 # Set LOG directory
 LOGDIR="/boot/logs/"
 
-# Default nics if $ETHERTNET_NICS is defined
-if [ -z ${ETHERNET_NICS} ]; then
+# Accept spaces as well as commas between the nics.
+ETHERNET_NICS=`echo ${ETHERNET_NICS} | tr -s ' ,' ','`
+
+# Default nics if $ETHERNET_NICS is not defined
+if [ -z "${ETHERNET_NICS}" ]; then
 	get_nics
 	ETHERNET_NICS=`/usr/bin/cat /tmp/nics`
 fi
